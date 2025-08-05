@@ -1,0 +1,607 @@
+@import "tailwindcss";
+
+@theme {
+  /* ... */
+}
+@import "tailwindcss";
+
+@theme {
+  /* ... */
+}
+@import "tailwindcss";
+
+@theme {
+  /* ... */
+}
+body{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #F5EBE0 ;
+}
+main{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #F5EBE0 ;
+  gap: 90px;
+}
+section{
+  width: 100%;
+  height: 100%;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+.navbarlaptop{
+  width: 100%;
+  
+  height: 100%;
+  display: none;
+  justify-content: space-evenly;
+  align-items: center;
+color: #2F231D ;
+padding: 12px 14px;
+}
+.links{
+  display:flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 12px;
+}
+.links span:hover{
+  color: #677174 ;
+  text-decoration: underline;
+}
+.logo img{
+  width: 50px;
+  height: 50px;
+}
+.logo{
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+#cart{
+  
+  width: 36px;
+  height: 36px;
+}
+.input{
+  
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 8px;
+}
+#search{
+  border: 2px solid #2F231D ;
+  padding: 6px 12px;
+  border-radius: 32px;
+  margin: 0px 8px;}#cart {
+    /* Corrected animation shorthand */
+    /* animation-name | animation-duration | animation-timing-function | animation-delay | animation-iteration-count | animation-direction | animation-fill-mode | animation-play-state */
+    animation: cart 2s ease-in-out 4s infinite alternate; /* Simplified and corrected */
+    /* 2s duration, ease-in-out timing, 0s delay, infinite iterations, alternates direction */
+    /* 'alternate' will go 0% -> 100% -> 0% (reverse), so you don't need 'alternate-reverse' unless you want 100% -> 0% -> 100% start */
+    /* If you want a pause *after* each iteration before reversing, you might consider animation-delay,
+       but usually, 'animation-delay' is for delaying the *start* of the first iteration.
+       If you want a delay between iterations, you might need two keyframes or use steps.
+       For a simple back-and-forth, `alternate` is great. */
+
+    /* Let's try to mimic your desired delay behavior */
+    /* If you meant a 2-second delay *before* the first iteration, and then it continues infinitely alternating: */
+    /* animation: cart 2s ease-in-out 2s infinite alternate; */
+
+    /* If you want it to pause for 2s at the end of each forward/backward cycle, that's more complex with pure CSS,
+       but a common interpretation of "delay" in your original might be an initial delay.
+       I'll use `alternate` for smooth back-and-forth. */
+}
+
+@keyframes cart {
+    0% {
+        /* Combine transform properties */
+        transform: translateX(0px) rotateZ(0deg);
+    }
+    100% {
+        /* Combine transform properties and make translate more noticeable */
+        transform: translateX(5px) rotateZ(-10deg); /* Increased translate for visibility */
+    }
+
+}
+.mobilenavbar img{
+  
+  width: 36px;
+  height: 36px;
+}
+.mobilenavbar{
+  
+  width: 100%;
+  
+  height: 100%;
+  display: none;
+  justify-content: space-evenly;
+  align-items: center;
+color: #2F231D ;
+padding: 12px 14px;
+position: relative;
+}
+.check{
+  display: none;
+}
+.check:checked ~ .mobilelinks {
+
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+display: flex;
+position: absolute;
+bottom: -200px;
+}
+.mobilelinks span{
+  padding: 12px 48px;
+  width: 100%;
+}
+.mobilelinks{
+  width: 100%;
+  margin: 0px ;
+  left: 0px;
+  
+}
+.mobilelinks span:hover{
+  background-color: #D6CCC2  ;
+}
+.mobilelinks{display: none;
+}
+.mobilenavbar .inputindex{
+  
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: column;
+}
+
+@media (min-width:640px ) and ( max-width:1024px){
+  .latestarrivalscard{
+     width: 40%;
+  }
+  .categories{
+    flex-direction: column;
+  }
+  .smallcat{
+    width: 80%;
+  }
+  .cat1{
+    width: 80%;
+  }
+  .salestext{
+    width: 80%;
+  }
+  .sales{
+    justify-content: center;
+    flex-direction: column;
+  }
+  .mobilenavbar{
+    display: flex;
+    
+  }
+  
+  .material3{
+      bottom: 33%;
+ right: 79%;
+  }
+  .herosection{
+    justify-content: center;
+    
+flex-direction: column-reverse;
+
+  }
+  .text{
+    width: 80%;
+  }
+  .shape{
+    width: 60%;
+     padding: 48px 0px;
+  }
+  .shape img{
+    scale:1.1;
+  }
+  #search{
+    width: 88px;
+    justify-content: center;
+    display: flex
+;
+    align-items: center;
+  }
+}
+@media (min-width:1024px){
+  .smallcat{
+    width: 40%;
+
+  }
+  .cat1{
+    width: 40%;
+  }
+  .salestext{
+    width: 80%;
+  }
+  .salessubtext{
+    margin: 10% 0%;
+  }
+  .latestarrivalscard{
+     width: 20%;
+  }
+  .herosection{
+    justify-content: space-evenly;
+    
+flex-direction: row;
+
+  }
+  
+  .material3{
+      bottom: 32%;
+ right: 42%;
+  }
+  .navbarlaptop{
+    display: flex;
+  }
+.text{
+   width: 30%;
+
+}
+  .shape{
+    width: 35%;
+     padding: 72px 0px;
+  }
+  .shape img{
+    scale:1;
+  }
+}
+@media (max-width:640px){
+  .latestarrivals{
+  }
+
+  .categories{
+    flex-direction: column;
+  }
+  .smallcat{
+    width: 80%;
+  }
+  .cat1{
+    width: 80%;
+  }
+  .salessubtext{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .sales{
+    justify-content: center;
+    flex-direction: column;
+  }
+  .latestarrivalscard{
+     width: 80%;
+  }
+  .mobilenavbar{
+    display: flex;
+    
+  }
+  
+  .material3{
+      bottom: 33%;
+ right: 79%;
+  }
+  .herosection{
+    justify-content: center;
+    
+flex-direction: column-reverse;
+
+  }
+  .text{
+    width: 80%;
+  }
+  .shape{
+    width: 80%;
+     padding: 48px 0px;
+  }
+  .shape img{
+    scale:1.1;
+  }
+  #search{
+    width: 88px;
+    justify-content: center;
+    display: flex
+;
+    align-items: center;
+  }
+}
+.herosection{
+display: flex;
+  width: 100%;
+  padding: 16px;
+  height: 100%;
+  justify-content: space-evenly;
+  overflow: hidden;
+  align-items: center;
+  gap: 32px;
+  position: relative;
+
+}
+.text{
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+  padding: 16px;
+  position: relative;
+  z-index: 5;
+ }
+.herosectionhead{
+  font-size: 48px;
+  font-weight: 700;
+   z-index: 5;
+
+  width: 100%;
+}
+.herosectionsubhead{
+  font-size: 24px;
+font-weight: 600;
+width: 100%;
+ z-index: 5;
+
+}
+.shape{
+  background-color: #D6CCC2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+  z-index: 5;
+}
+.shape img{
+  filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.2));
+
+  aspect-ratio: 16/16;
+}
+.material1{
+  width: 100px;
+  height: 50px;
+  background-color: #D5bdaf;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  position: absolute;
+  top: 8px;
+ z-index: 3;
+ transform: rotateZ(-45deg );
+ left: 0px;
+}
+.material2{
+  width: 100px;
+  height: 10px;
+  border-radius: 8px;
+  border:50px solid #e3d5ca;
+  border-left: 50px;
+  border-right: 50px;
+  position: absolute;
+  top: 30px;
+ z-index: 3;
+ transform: rotateZ(75deg );
+ right: 20%;
+}
+.material3{
+  width: 100px;
+  height: 10px;
+  border-radius: 8px;
+  border:50px solid #edede9;
+  border-left: 50px;
+  border-right: 50px;
+  position: absolute;
+
+ z-index: 3;
+ transform: rotateZ(75deg );
+ transform: skewY(10px);
+}
+.latestarrivals{
+  width: 100%;
+    
+  padding-left: 50vw;
+  padding-right: 50vw;
+  
+  height: 100%;
+  display: flex;
+  gap: 64px;
+  align-items: center;
+  overflow-x: auto;
+  flex-shrink: 0;
+  scroll-snap-type:x mandatory;
+  scroll-behavior: smooth;
+}
+.latestarrivals {
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* Internet Explorer and Edge */
+}
+
+.latestarrivals::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.latestarrivalscard{
+ 
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #ede3e9;
+  border-radius: 8px;
+  scroll-snap-align: center;
+  padding: 48px 24px;
+}
+.latestarrivalscard img{
+  width:100%;
+  height: 300px;
+}
+.latestarrivalscard .textofproduct{
+  font-size: 24px;
+} 
+.price{
+  display:flex;
+  gap: 8px;
+  font-size: 20px;
+}
+.cutthroughprice{
+  text-decoration: line-through;
+}
+.headlatestarrivals{
+  font-size: 36px;
+  width: 100%;
+  text-align: center;
+  font-weight: 600;
+}
+.sales{
+  background-color: #E3D5CA ;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  display: flex;
+  color: #333333 ;
+  padding: 32px;
+  overflow: hidden;
+}
+.salestext{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 32px;
+}
+.salestexthead{
+ font-size: 48px; 
+ font-weight: 600;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ text-align: center;
+ align-items:  center;
+}
+.salestexthead span{
+  font-size: 18px;
+}
+.salessubtext{
+  font-size:28px;
+  display:flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+  gap:32px;
+   color:#F5EBE0 ;
+}
+.sales img{filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.2));
+}
+.offer{
+  background-color: #D5BDAF ;
+ display: flex;
+ justify-content: center;
+ text-align: center;
+ align-items: center;
+ padding: 8px  32px;
+ border-radius: 36px;
+ }
+ .offer:hover{
+   background-color: #C3AD9E;
+ }
+ @keyframes pulsatingBorder {
+  0% { box-shadow: 0 0 0px 0px rgba(213, 189, 175, 0.7); } /* Start with no visible glow */
+  50% { box-shadow: 0 0 0px 5px rgba(213, 189, 175, 0); } /* Glow expands and fades out */
+  100% { box-shadow: 0 0 0px 0px rgba(213, 189, 175, 0.7); } /* Resets to start */
+}
+
+
+.startingoffer{
+
+border-radius: 36px;
+  background-color: #D5BDAF ;
+ display: flex;
+ justify-content: center;
+ text-align: center;
+ align-items: center;
+ padding: 8px 32px;
+
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;animation: pulsatingBorder 3s ease-out infinite; /* Shorter duration for more emphasis, no alternate needed for this effect */
+
+}
+.categories{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  padding: 64px;
+  
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 36px;
+}
+.cat1{background: linear-gradient(180deg, #F5EBE0 0%, rgba(227, 213, 202, 0.4) 100%);
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 600;
+  border-radius: 12px;
+  
+}
+.smallcat{
+  display:flex;
+  flex-direction: column;
+  gap: 32px;
+  height: 100%;
+}
+.smallcat span{
+  
+  width: 100%;
+  height: 215px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 600;
+  border-radius: 12px;
+}
+.smallcat1{
+  background-color: #D6CCC2;
+  
+}
+.smallcat2{
+  background-color: #E3D5CA;
+  
+}
+.categorieshead{
+  
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+}
